@@ -4,10 +4,10 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "dev:server": "node server/dev.js",
-    "dev:all": "node server/dev.js & vite",
-    "build": "vite build",
+    "dev": "node init && vite",
+    "dev:server": "node init && node server/dev.js",
+    "dev:all": "node init && node server/dev.js & vite",
+    "build": "node init && vite build",
     "preview": "vite preview",
     "seed-check": "node -e \"import('./lib/dbConnect.js').then(m=>m.default()).then(()=>import('./lib/seed.js')).then(s=>s.ensureSeedData()).then(()=>console.log('MongoDB OK + admin seeded')).then(()=>process.exit(0)).catch(e=>{console.error(e);process.exit(1)})\""
   },

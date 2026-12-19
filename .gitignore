@@ -29,6 +29,4 @@ dist-ssr
 .vercel
 
 # secrets and editor folders (restored)
-.env
-.env.local
-.vscode/*
+config.bat
